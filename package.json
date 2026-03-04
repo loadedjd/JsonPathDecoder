@@ -9,6 +9,6 @@
   "author": "Jared Williams",
   "license": "ISC",
   "dependencies": {
-    "regex": "^0.1.1"
+    "regex": "^6.1.0"
   }
 }
